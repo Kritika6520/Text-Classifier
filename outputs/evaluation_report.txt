@@ -1,0 +1,22 @@
+Evaluation on a random stratified holdout from the included starter dataset.
+This is not an independent real-world benchmark.
+Dataset rows used: 486
+Train/test rows: 388/98
+Accuracy: 0.9184
+Weighted F1: 0.9157
+Accuracy by script_type (holdout):
+  Latin: 1.0000
+  Native: 0.9143
+  Romanized: 0.8936
+
+              precision    recall  f1-score   support
+
+     English       1.00      1.00      1.00        16
+    Gujarati       0.90      0.95      0.93        20
+       Hindi       0.83      0.95      0.89        21
+     Marathi       0.94      0.71      0.81        21
+      Telugu       0.95      1.00      0.98        20
+
+    accuracy                           0.92        98
+   macro avg       0.93      0.92      0.92        98
+weighted avg       0.92      0.92      0.92        98
